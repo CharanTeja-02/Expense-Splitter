@@ -1,0 +1,22 @@
+[
+  {
+    "person": "charan",
+    "amount": 500,
+    "description": "nawabs food"
+  },
+  {
+    "person": "srikar",
+    "amount": 200,
+    "description": "dlf"
+  },
+  {
+    "person": "aditya",
+    "amount": 350,
+    "description": "badam milk"
+  },
+  {
+    "person": "jithendra",
+    "amount": 0,
+    "description": ""
+  }
+]

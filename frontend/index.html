@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Splitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Expense Splitter</h1>
+
+    <!-- Add Expense -->
+    <div class="card">
+      <h2>Add Expense</h2>
+      <form id="expenseForm">
+        <input type="text" id="person" placeholder="Person Name" required>
+        <input type="number" id="amount" placeholder="Amount" required>
+        <input type="text" id="description" placeholder="Description (optional)">
+        <button type="submit">Add Expense</button>
+      </form>
+    </div>
+
+    <!-- View Expenses -->
+    <div class="card">
+      <h2>All Expenses</h2>
+      <table id="expensesTable">
+        <thead>
+          <tr>
+            <th>Person</th>
+            <th>Amount</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- Balance Summary -->
+    <div class="card">
+      <h2>Settle-Up Summary</h2>
+      <button id="calculateBtn">Calculate Balance</button>
+      <ul id="balanceList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
